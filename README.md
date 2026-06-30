@@ -1,8 +1,6 @@
 # How to perform Zoom in and Zoom out action by mouse scroll with Syncfusion EJ2 Javascript (ES5) Scheduler
 
-## Repository Description
-
-This repository demonstrates how to implement interactive zoom functionality in the Syncfusion EJ2 Javascript (ES5) Scheduler using mouse scroll events. The project showcases advanced event scheduling with timeline views and provides a complete working example for developers.
+This repository demonstrates how to implement interactive zoom functionality in the [JavaScript Scheduler](https://www.syncfusion.com/javascript-ui-controls/js-scheduler) using mouse scroll events. The project showcases advanced event scheduling with timeline views and provides a complete working example for developers.
 
 ## Scheduler features covered in this Project
 
